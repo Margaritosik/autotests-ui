@@ -46,5 +46,3 @@ def test_successful_registration():
         description_text = page.get_by_test_id('courses-list-empty-view-description-text')
         expect(description_text).to_be_visible()
         expect(description_text).to_have_text('Results from the load test pipeline will be displayed here')
-
-        page.wait_for_timeout(5000)
